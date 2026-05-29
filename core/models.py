@@ -48,6 +48,6 @@ class Booking(models.Model):
         verbose_name = "Бронювання"
         verbose_name_plural = "Бронювання"
         ordering = ["-created_at"]
-
+#wewmr
     def __str__(self):
         return f"{self.guest_name} - Room {self.room.number}"
