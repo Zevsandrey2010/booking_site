@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Rooms</title>
+</head>
+<body>
+
+    <h1>Список кімнат</h1>
+
+    {% for room in rooms %}
+        <div>
+            <h3>Кімната №{{ room.number }}</h3>
+            <p>Категорія: {{ room.category.name }}</p>
+            <p>Ціна: {{ room.price_per_night }} грн</p>
+
+            {% if room.is_available %}
+                <p>Доступна</p>
+            {% else %}
+                <p>Зайнята</p>
+            {% endif %}
+        </div>
+        <hr>
+    {% endfor %}
+
+</body>
+</html>
